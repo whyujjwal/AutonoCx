@@ -1,0 +1,33 @@
+{
+  "cli_version": "0.4.5",
+  "checkpoint_id": "62b7ba8ab685",
+  "session_id": "c3dbe568-216f-454e-ae83-f3b0e175b2bd",
+  "strategy": "manual-commit",
+  "created_at": "2026-04-16T14:36:49.625776Z",
+  "branch": "main",
+  "checkpoints_count": 2,
+  "files_touched": [
+    "AutonoCX_Proposal.docx",
+    "apps/web/src/components/landing/Hero.tsx"
+  ],
+  "agent": "Claude Code",
+  "turn_id": "079fdfc6cf2d",
+  "transcript_identifier_at_start": "ea52e37e-56b1-445b-b5de-71f960fa41e5",
+  "token_usage": {
+    "input_tokens": 2458,
+    "cache_creation_tokens": 744720,
+    "cache_read_tokens": 31717865,
+    "output_tokens": 102929,
+    "api_call_count": 195
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-04-16T14:36:48.924338Z",
+    "agent_lines": 0,
+    "human_added": 6196,
+    "human_modified": 185,
+    "human_removed": 0,
+    "total_committed": 6196,
+    "agent_percentage": 0
+  },
+  "transcript_path": ".claude/projects/-Users-ujjwalraj-Developer-upwork-AutonoCX/c3dbe568-216f-454e-ae83-f3b0e175b2bd.jsonl"
+}
